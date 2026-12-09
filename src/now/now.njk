@@ -1,16 +1,23 @@
 <h2>Personal</h2>
 <ul>
-  <li>Bought a VW T5 Transporter van to convert into a camper van - so that will keep me busy for a while. Previous owner had started the conversion, but I wasn't happy with the carpeting, so I've striped the back of the van back to metal.</li>
+  <li>Finished the installation of the rear Wolfbox camera on the van alongside a new licence plate trim and new licence LEDs - just need to oull the wiring through the existing door loom and this job will be complete</li>
 </ul>
 
-<h2>Projects</h2>
+<h2>Work</h2>
+<p>This week's most significant achievement was the development of my juanfernandes.uk Figma design system, alongside closing out some Multi Creative Media client work.</p>
 <ul>
-  <li>I’ve been spending quite a bit of time working on the site recently - adding new <a href="/logs/">Logs</a> and <a href="/collections/">Collections</a> sections, tidying up parts of the HTML and CSS, and refining various pages across the site.</li>
+  <li>Multi Creative Media
+    <ul>
+      <li>Hype Cosmetics: Confirmed that all outstanding work has now been completed.</li>
+      <li>Acorn Dog Training: Confirmed that Sophie has decided to use another provider. This opportunity is now closed.</li>
+    </ul>
+  </li>
 </ul>
 
 <h2>Watching</h2>
 {% set latestFilm = watch.movies[0] %}
 {% set latestEp = watch.tvEpisodes[0] %}
+{% set currentBook = reading.currentBooks[0] %}
 <div class="dash-grid dash-grid--2-col">
   <section class="dash-card">
     <div class="dash-card__body">
@@ -115,8 +122,56 @@
 <h2>Reading</h2>
 
 <h3>Books</h3>
-<ul>
-  <li><a href="https://bookwyrm.social/book/73015/s/everythings-eventual">Everything's Eventual by Stephen King</a></li>
-</ul>
+  <div class="dash-grid dash-grid--2-col">
+    <section class="dash-card">
+      <div class="dash-card__body">
+        <h4 class="dash-card__heading">Currently reading</h4>
+        <div class="dash-card__latest">
+                  {% if currentBook %}
+          <div class="dash-card__header">
+            {% if currentBook.img %}
+            <img 
+              src="{{ site.cloudinary_url }}w_180,h_276,f_auto/books/{{ currentBook.img }}"
+              alt="{{ currentBook.title }}"
+              width="180"
+              height="276"
+              loading="lazy"
+              class="media-card__poster media-card__poster-3-3"
+            >
+            {% endif %}
+            <div>
+              <h4 class="dash-card__title">
+                {% if currentBook.url %}
+                  <a href="{{ currentBook.url }}" target="_blank" rel="noopener">{{ currentBook.title }}</a>
+                {% else %}
+                  {{ currentBook.title }}
+                {% endif %}
+              </h4>
+
+              <div class="dash-card__meta">
+                {% if currentBook.author %}
+                <span>{{ currentBook.author }}</span>
+                {% endif %}
+                {% if currentBook.subtitle %}
+                <span>{{ currentBook.subtitle }}</span>
+                {% endif %}
+              </div>
+
+              {% if currentBook.notes %}
+                <p class="dash-card__muted">{{ currentBook.notes }}</p>
+              {% endif %}
+            </div>
+          </div>
+        {% else %}
+          <p class="dash-card__muted">Nothing marked as currently reading.</p>
+        {% endif %}
+        </div>
+        <div class="dash-card__links">
+          <a href="/logs/reading/books/">Browse all books →</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
 
 <h3>Articles</h3>

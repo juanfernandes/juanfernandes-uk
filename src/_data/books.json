@@ -1,5 +1,16 @@
 [
     {
+        "title": "Never Flinch",
+        "subtitle": "",
+        "author": "Stephen King",
+        "img": "never-flinch",
+        "url": "https://openlibrary.org/books/OL57539075M/Never_Flinch",
+        "notes": "",
+        "status": "reading",
+        "yearRead": "",
+        "current": true
+    },
+    {
         "title": "Everything's Eventual",
         "subtitle": "14 Dark Tales",
         "author": "Stephen King",
@@ -7,8 +18,7 @@
         "url": "https://openlibrary.org/books/OL10630716M/Everything%27s_Eventual",
         "notes": "",
         "status": "read",
-        "yearRead": "2026",
-        "current": false
+        "yearRead": "2026"
     },
     {
         "title": "Holly",
