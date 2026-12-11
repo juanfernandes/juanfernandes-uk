@@ -8,6 +8,8 @@
         "notes": "",
         "status": "reading",
         "yearRead": "",
+        "dateStarted": "09/12/2026",
+        "format": "paperback",
         "current": true
     },
     {
@@ -18,6 +20,7 @@
         "url": "https://openlibrary.org/books/OL10630716M/Everything%27s_Eventual",
         "notes": "",
         "status": "read",
+        "format": "paperback",
         "yearRead": "2026"
     },
     {
