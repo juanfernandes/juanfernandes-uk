@@ -1,5 +1,17 @@
 [
   {
+    "title": "Context-aware headings in HTML - Manuel Matuzovic",
+    "url": "https://www.matuzo.at/blog/2026/content-aware-headings",
+    "content": "A common issue that we've probably all faced at some point is having a component that includes a heading, which sometimes should be an H2 and sometimes maybe an…",
+    "date": "2026-12-15T00:57:02.000Z"
+  },
+  {
+    "title": "The problem with HTML reset buttons",
+    "url": "https://adamsilver.io/blog/the-problem-with-html-reset-buttons/",
+    "content": "22 February 2026 Last week I read a post by designer and frontend dev, Theodore Soti: Stop clearing forms with JavaScript. The browser already knows how. I…",
+    "date": "2026-12-14T23:51:14.000Z"
+  },
+  {
     "title": "Your family should have a shared two-factor authentication code",
     "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
     "content": "\"Hi mum. I've broken my phone - this is my new number. Can you save it please? xxx\" Despite not being a parent, a surprising number of my imaginary children…",
