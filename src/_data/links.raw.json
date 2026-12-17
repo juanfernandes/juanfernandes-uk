@@ -1,5 +1,17 @@
 [
   {
+    "title": "Going Full Circle on CSS Toggle Transitions | chriskirknielsen",
+    "url": "https://chriskirknielsen.com/blog/going-full-circle-css-toggle-transitions/",
+    "content": "I recently worked on some “accordion” component with a custom marker to indicate open and closed states. I had it set up so the marker, a chevron, would rotate…",
+    "date": "2026-12-16T23:07:00.000Z"
+  },
+  {
+    "title": "Web whetstones",
+    "url": "https://dbushell.com/2026/05/18/web-whetstone/",
+    "content": "Monday 18 May 2026 How do you stay sharp as a web developer and/or designer? I’ll share my advice below. I’m also looking for front-end folk to advise me too.…",
+    "date": "2026-12-16T23:00:39.000Z"
+  },
+  {
     "title": "Context-aware headings in HTML - Manuel Matuzovic",
     "url": "https://www.matuzo.at/blog/2026/content-aware-headings",
     "content": "A common issue that we've probably all faced at some point is having a component that includes a heading, which sometimes should be an H2 and sometimes maybe an…",
