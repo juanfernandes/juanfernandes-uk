@@ -1,5 +1,11 @@
 [
   {
+    "title": "I am a smolweb advocate and, sometimes, I use LLMs. | Adële's blog",
+    "url": "https://adele.pages.casa/md/blog/sometimes-i-use-llms.md",
+    "content": "I am a smolweb advocate and, sometimes, I use LLMs. | Adële's blog Adële's blog About Blog Archives RSS 2026-05-02 19:15 I spend a lot of time thinking about…",
+    "date": "2026-12-23T20:10:41.000Z"
+  },
+  {
     "title": "Going Full Circle on CSS Toggle Transitions | chriskirknielsen",
     "url": "https://chriskirknielsen.com/blog/going-full-circle-css-toggle-transitions/",
     "content": "I recently worked on some “accordion” component with a custom marker to indicate open and closed states. I had it set up so the marker, a chevron, would rotate…",
